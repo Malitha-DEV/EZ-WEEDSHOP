@@ -1,0 +1,38 @@
+{
+    "name": "ez_weedshop",
+    "version": "1.0.0",
+    "description": "Advanced Cannabis Shop System for FiveM",
+    "author": "EZ WeedShop",
+    "frameworks": [
+        "qb-core",
+        "qbx_core",
+        "esx"
+    ],
+    "dependencies": {
+        "required": [
+            "ox_lib"
+        ],
+        "recommended": [
+            "ox_target",
+            "ox_inventory",
+            "oxmysql"
+        ],
+        "optional": [
+            "qb-target",
+            "qb-inventory",
+            "ps-inventory",
+            "ps-dispatch",
+            "cd_dispatch"
+        ]
+    },
+    "features": [
+        "Weed Shop System",
+        "Weed Picking",
+        "Crafting System",
+        "Player Selling",
+        "Consumable Items",
+        "Drug Effects",
+        "Police Integration",
+        "Multi-Framework Support"
+    ]
+}
